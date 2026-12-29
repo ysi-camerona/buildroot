@@ -1,0 +1,10 @@
+config BR2_PACKAGE_RPI_PINCTRL
+	bool "rpi-pinctrl"
+	help
+	  pinctrl is a more powerful replacement for raspi-gpio,
+	  a tool for displaying and modifying the GPIO and
+	  pin muxing state of a system. It accesses the hardware
+	  directly, bypassing the kernel drivers, and as such
+	  requires root privilege
+
+	  https://github.com/raspberrypi/utils

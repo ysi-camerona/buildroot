@@ -620,6 +620,9 @@ F:	configs/ti_am62px_sk_defconfig
 F:	configs/ti_am62x_sk_defconfig
 F:	configs/ti_am64x_sk_defconfig
 
+N:	Cameron Auser <cameron.auser@yardi.com>
+F:	package/rpi-pinctrl/
+
 N:	Carlo Caione <carlo.caione@gmail.com>
 F:	package/jailhouse/
 F:	package/sunxi-boards/
